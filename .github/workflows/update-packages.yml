@@ -10,7 +10,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
       - name: Install nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
         with:
           # Nix 2.35+ stops copying local flake sources to the store, which breaks
           # nix-update 1.16.0's getFlake (Mic92/nix-update#693). Unpin once a fixed
